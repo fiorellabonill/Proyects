@@ -20,6 +20,4 @@ The CatBoost model achieved **81.26% accuracy**, **65.53% balanced accuracy**, a
 
 Because the target classes are imbalanced, I evaluated class-level performance as well as overall accuracy. The model identified functional pumps most reliably, while pumps that were functional but needed repair were harder to distinguish. This highlights an important opportunity for further model improvement.
 
-## Business Relevance
 
-The predictions could help maintenance teams identify pumps that may need attention and better prioritize inspections and repair resources. The project also shows how machine learning can support infrastructure planning while making model limitations visible to decision-makers.
