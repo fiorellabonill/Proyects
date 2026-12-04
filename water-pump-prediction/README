@@ -1,8 +1,0 @@
-Water Pump Status Prediction
-
-This project uses machine learning to predict the condition of water pumps in rural Tanzania. The goal is to help prioritize maintenance by classifying each pump as functional, non-functional, or functional but in need of repair.
-
-The workflow covers data cleaning, exploratory analysis, feature engineering, model training, and evaluation. I created features such as pump age and trained a CatBoost multiclass classifier, which handles categorical data directly.
-
-Tech Stack
-ine learning can support infrastructure planning while making model limitations visible to decision-makers.
